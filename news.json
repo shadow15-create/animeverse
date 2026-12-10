@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T03:04:24.853972+00:00",
+  "lastUpdated": "2026-12-10T22:48:11.723204+00:00",
   "sourcesUpdated": [
     "MyAnimeList",
     "Anime News Network",
@@ -7,6 +7,195 @@
   ],
   "sourcesUnavailable": [],
   "articles": [
+    {
+      "title": "Cygames to Migrate 5 Games to Amazon Web Services After Unauthorized Access Incident at Current Server Provider NHN Techorus",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/cygames-to-migrate-5-games-to-amazon-web-services-after-unauthorized-access-incident-at-current-/.244657",
+      "source": "Anime News Network",
+      "published": "2026-12-10T20:00:00+00:00",
+      "summary": "Affected games include Granblue Fantasy , Japanese version of Uma Musume Pretty Derby"
+    },
+    {
+      "title": "Charisma Anime Shares Iori Motohashi, Kei Sarukawa Character Trailers",
+      "url": "https://crunchyroll.com/news/latest/2026/12/10/charisma-anime-kei-sarukawa-iori-motohashi-character-trailers",
+      "source": "Crunchyroll",
+      "published": "2026-12-10T18:15:00+00:00",
+      "summary": "The media mix adaptation premieres on January 7, 2027"
+    },
+    {
+      "title": "Yaiba: Samurai Legend Omnibus Volume 2 Manga Review",
+      "url": "https://www.animenewsnetwork.com/review/yaiba/samurai-legend/omnibus-volume-2/.244068",
+      "source": "Anime News Network",
+      "published": "2026-12-10T17:00:00+00:00",
+      "summary": "Onimaru will stop at nothing to accomplish his goal of being the strongest, and that means getting rid of Yaiba, even if he’ll need to dig up a long-dead samurai to do it!"
+    },
+    {
+      "title": "Pole Princess!! -Croix du Nord- Anime Shares New Trailer, Visual and Cast",
+      "url": "https://crunchyroll.com/news/latest/2026/12/10/pole-princess-croix-du-nord-anime-new-trailer-visual-cast",
+      "source": "Crunchyroll",
+      "published": "2026-12-10T16:45:00+00:00",
+      "summary": "The new Pole Princess!! anime premieres in Japan on January 29, 2027"
+    },
+    {
+      "title": "The 10 Best JRPGs of 2026 Worth Playing",
+      "url": "https://crunchyroll.com/news/features/2026/12/10/best-jrpgs-2026",
+      "source": "Crunchyroll",
+      "published": "2026-12-10T16:00:00+00:00",
+      "summary": "Another year, another list of the best JRPGs to play"
+    },
+    {
+      "title": "Netflix Streams Grotesqqque Anime Film Worldwide on December 25",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/netflix-streams-grotesqqque-anime-film-worldwide-on-december-25/.244654",
+      "source": "Anime News Network",
+      "published": "2026-12-10T15:35:08+00:00",
+      "summary": "English-subbed trailer streamed for omnibus film with 3 stories"
+    },
+    {
+      "title": "This Week in Anime - A (Visual) Novel Idea",
+      "url": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-10/.244617",
+      "source": "Anime News Network",
+      "published": "2026-12-10T15:00:00+00:00",
+      "summary": "Before every anime season included Narou-originating titles, anime had a different source: visual novels!"
+    },
+    {
+      "title": "The World's Strongest Witch ‒ Episode 10",
+      "url": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-10/.244644",
+      "source": "Anime News Network",
+      "published": "2026-12-10T13:30:00+00:00",
+      "summary": "Lorna may have cheated the game, but she is thriving while she does so and it remains a lot of fun to watch this adorable forum lurker continue to live her best life."
+    },
+    {
+      "title": "Though I Am an Inept Villainess Cour 2 Anime Reveals January 10 Premiere Date in New Trailer",
+      "url": "https://crunchyroll.com/news/latest/2026/12/10/though-i-am-an-inept-villainess-cour-2-anime-premiere-date-cast-trailer",
+      "source": "Crunchyroll",
+      "published": "2026-12-10T13:27:00+00:00",
+      "summary": "Additional cast and opening theme song performer revealed for light novel adaptation"
+    },
+    {
+      "title": "Seven Sleeping Beauties Anime Reveals Protagonist Character Trailer, Visual and Cast",
+      "url": "https://crunchyroll.com/news/latest/2026/12/10/seven-sleeping-beauties-anime-alec-cast-character-trailer-visual",
+      "source": "Crunchyroll",
+      "published": "2026-12-10T13:21:00+00:00",
+      "summary": "Mankyu directs the romance series at Studio Gokumi and AXsiZ SMASH"
+    },
+    {
+      "title": "Godzilla Minus Zero Falls to #3, Chiikawa Anime Film to #4 in Japan",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/godzilla-minus-zero-falls-to-no.3-chiikawa-anime-film-to-no.4-in-japan/.244590",
+      "source": "Anime News Network",
+      "published": "2026-12-10T13:15:00+00:00",
+      "summary": "Live-action My Sister's Boyfriend film opens at #5"
+    },
+    {
+      "title": "Nabe ni Tama o Ukenagara Anime Reveals January 5 Premiere Date in New Trailer",
+      "url": "https://crunchyroll.com/news/latest/2026/12/10/nabe-ni-tama-o-ukenagara-anime-premiere-date-trailer-theme-songs-visual-cast",
+      "source": "Crunchyroll",
+      "published": "2026-12-10T13:13:00+00:00",
+      "summary": "Key art, additional cast and theme song info also unveiled for gourmet adventure series"
+    },
+    {
+      "title": "Patlabor EZY File 3 Anime Publishes New Trailer, Visual",
+      "url": "https://crunchyroll.com/news/latest/2026/12/10/patlabor-ezy-file-3-anime-new-trailer-key-visual",
+      "source": "Crunchyroll",
+      "published": "2026-12-10T13:07:00+00:00",
+      "summary": "Conclusion to theatrical OVA series begins screening in Japan on March 5, 2027"
+    },
+    {
+      "title": "Reincarnated as a Sword Season 2 ‒ Episode 11",
+      "url": "https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-11/.244642",
+      "source": "Anime News Network",
+      "published": "2026-12-10T12:33:40+00:00",
+      "summary": "Placement-wise, this is the same Big Fight song and dance we've seen before; it's just that the evenly matched nature of the engagement forces everyone to up their game."
+    },
+    {
+      "title": "Though I Am an Inept Villainess TV Anime Reveals New Opening Theme, More Cast, January 10 Debut for 2nd Part",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/though-i-am-an-inept-villainess-tv-anime-reveals-new-opening-theme-more-cast-january-10-debut-for-/.244653",
+      "source": "Anime News Network",
+      "published": "2026-12-10T12:14:01+00:00",
+      "summary": "Kōsuke Toriumi, Kenichirō Matsuda, Toshiya Miyata join cast; 2nd part debuts on January 10"
+    },
+    {
+      "title": "Seven Sleeping Beauties Anime Casts Toshiki Kumagai",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/seven-sleeping-beauties-anime-casts-toshiki-kumagai/.244652",
+      "source": "Anime News Network",
+      "published": "2026-12-10T11:46:39+00:00",
+      "summary": "Kumagai stars as prince Alec in 2027 anime"
+    },
+    {
+      "title": "Nabe ni Tama wo Ukenagara Anime's New Video Reveals More Cast & Staff, Theme Songs, January 5 Debut",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/nabe-ni-tama-wo-ukenagara-anime-new-video-reveals-more-cast-and-staff-theme-songs-january-5-debut/.244651",
+      "source": "Anime News Network",
+      "published": "2026-12-10T11:22:57+00:00",
+      "summary": "Misaki Kuno, Hibiku Yamamura, Yume Matsumura, Yurika Hirayama join anime's cast"
+    },
+    {
+      "title": "'Futsutsuka na Akujo dewa Gozaimasu ga Part 2' Reveals Additional Cast, Opening Theme, Main Promo",
+      "url": "https://myanimelist.net/news/75040837?_location=rss",
+      "source": "MyAnimeList",
+      "published": "2026-12-10T10:47:17+00:00",
+      "summary": "The official website for Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den (Though I Am an Inept Villainess) television anime revealed additional cast, opening theme song, and the main promotional video for the Part 2 on Thursday. The second part, adapting Satsuki Nakamura&#039;s fantasy romance light novel, is scheduled to premiere on the TV Tokyo network on January 10 at 11.45 p.m., followed by AT-X. Cast Rinki Ran: Kousuke Toriumi (Champignon no Majo) Eisen Kin: Kenichirou Mats"
+    },
+    {
+      "title": "Pole Princess!!: Croix du Nord CG Theatrical Anime Reveals Trailer, More Cast",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/pole-princess-croix-du-nord-cg-theatrical-anime-reveals-trailer-more-cast/.244650",
+      "source": "Anime News Network",
+      "published": "2026-12-10T10:11:09+00:00",
+      "summary": "Ruriko Noguchi voices new character Luchika Himeori"
+    },
+    {
+      "title": "'Nabe ni Tama wo Ukenagara' Reveals Additional Cast, Staff, Theme Songs, Main Promo",
+      "url": "https://myanimelist.net/news/75040710?_location=rss",
+      "source": "MyAnimeList",
+      "published": "2026-12-10T09:33:54+00:00",
+      "summary": "The official website for the television anime adaptation of Juntarou Aoki and Shin Moriyama&#039;s Nabe ni Tama wo Ukenagara (Getting Shots on Frying Pan) manga revealed the additional cast, staff, theme songs, a key visual (pictured right), and the main promotional video on Thursday. The anime is scheduled to premiere on Nippon TV on January 6 at 1.29 a.m., followed by Yomiuri TV, BS Nippon TV, and AT-X. Cast Rob: Misaki Kuno (Black Torch) Rodrigo: Hibiku Yamamura (Otome Kaijuu Caram&eacute;li."
+    },
+    {
+      "title": "Koma-Dori Mofmof Parade Stop-Motion Anime Reveals Promo Video, More Staff, January 10 Debut",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/koma-dori-mofmof-parade-stop-motion-anime-reveals-promo-video-more-staff-january-10-debut/.244648",
+      "source": "Anime News Network",
+      "published": "2026-12-10T09:12:10+00:00",
+      "summary": "Anime to run for 2 consecutive cours"
+    },
+    {
+      "title": "Patlabor EZY Anime's 'File 3' Film Reveals Trailer",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/patlabor-ezy-anime-file-3-film-reveals-trailer/.244649",
+      "source": "Anime News Network",
+      "published": "2026-12-10T08:43:43+00:00",
+      "summary": "3rd film containing final 2 episodes opens on March 5"
+    },
+    {
+      "title": "Midori Yūma's Maydare Tensei Monogatari Novels Get Anime Adaptation",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/midori-yuma-maydare-tensei-monogatari-novels-get-anime-adaptation/.244645",
+      "source": "Anime News Network",
+      "published": "2026-12-10T07:51:26+00:00",
+      "summary": "Remake of Yūma's original story Ore-tachi no Maō wa Kore kara da. launched in 2019"
+    },
+    {
+      "title": "'30-sai made Doutei dato Mahoutsukai ni Nareru Rashii' Creator Begins New Manga in January 2027",
+      "url": "https://myanimelist.net/news/75040348?_location=rss",
+      "source": "MyAnimeList",
+      "published": "2026-12-10T05:12:31+00:00",
+      "summary": "Yuu Toyota, the creator of 30-sai made Doutei dato Mahoutsukai ni Nareru Rashii (Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!), announced on X (formerly Twitter) on November 30 that their new manga, titled 40-sai de Motokare to Junai Suru Koto ni Nattan Da Ga (I&#039;m 40, and I&#039;ve Ended Up in a Pure Romance with My Ex-Boyfriend), will begin serialization on Gangan Online on January 1, 2027. The series will be available early on Comic Cmoa. Toyota originally posted the bo"
+    },
+    {
+      "title": "Chiikawa the Movie: The Secret of the Mermaid Island Anime Film Selected for International Film Festival Rotterdam",
+      "url": "https://crunchyroll.com/news/latest/2026/12/10/chiikawa-the-movie-the-secret-of-the-mermaid-island-anime-film-international-film-festival-rotterdam",
+      "source": "Crunchyroll",
+      "published": "2026-12-10T04:19:00+00:00",
+      "summary": "The film has earned 19.36 billion yen at Japanese box office"
+    },
+    {
+      "title": "Tales of Reincarnation in Maydare: This World's Worst Witch Anime Adaptation Announced",
+      "url": "https://crunchyroll.com/news/latest/2026/12/10/tales-of-reincarnation-in-maydare-this-worlds-worst-witch-anime-adaptation-announced",
+      "source": "Crunchyroll",
+      "published": "2026-12-10T04:03:00+00:00",
+      "summary": "The original novel is penned by the creator of Kakuriyo -Bed & Breakfast for Spirits-"
+    },
+    {
+      "title": "Light Novel 'Maydare Tensei Monogatari' Receives Anime Adaptation",
+      "url": "https://myanimelist.net/news/75040162?_location=rss",
+      "source": "MyAnimeList",
+      "published": "2026-12-10T04:00:39+00:00",
+      "summary": "Production company Kadokawa announced an anime adaptation of Midori Yuuma&#039;s Maydare Tensei Monogatari (Tales of Reincarnation in Maydare: This World&#039;s Worst Witch) light novel on Thursday, revealing a commemorative visual drawn by light novel illustrator Esora Amaichi (pictured above). Yuuma (Kakuriyo no Yadomeshi) began publishing the fantasy romance light novel series under the Fujimi L Bunko imprint, featuring illustrations by Amaichi in October 2019. Kadokawa published seventh vol."
+    },
     {
       "title": "JoJo’s Bizarre Adventure Anime Launches 15th Anniversary Project with Teaser Trailer",
       "url": "https://crunchyroll.com/news/latest/2026/12/10/jojos-bizarre-adventure-anime-15th-anniversary-project-teaser-trailer",
@@ -517,195 +706,6 @@
       "source": "Crunchyroll",
       "published": "2026-12-08T14:07:00+00:00",
       "summary": "Everyday comedy series about a toy puppy debuts on January 10"
-    },
-    {
-      "title": "#I'm Looking For a Zombie ‒ Episode 9",
-      "url": "https://www.animenewsnetwork.com/review/im-looking-for-a-zombie/episode-9/.244567",
-      "source": "Anime News Network",
-      "published": "2026-12-08T13:30:00+00:00",
-      "summary": "Despite the fact that this is an episode that is finally moving the plot along, I'm still ultimately unimpressed with how the show is telling its story."
-    },
-    {
-      "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 10",
-      "url": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-10/.244556",
-      "source": "Anime News Network",
-      "published": "2026-12-08T12:34:17+00:00",
-      "summary": "Suddenly, being alone all the time doesn’t feel quite so safe anymore."
-    },
-    {
-      "title": "Pokémon: Wild Card Anime Film's 2nd Teaser Confirms Real World Setting, Summer 2027 Opening",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-08/pokemon-wild-card-anime-film-2nd-teaser-confirms-real-world-setting-summer-2027-opening/.244589",
-      "source": "Anime News Network",
-      "published": "2026-12-08T12:11:52+00:00",
-      "summary": "CloverWorks animates 24th anime film following Pokémon player's journey via card battles"
-    },
-    {
-      "title": "Josemaru Short Anime's New Video Reveals Theme Song",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-08/josemaru-short-anime-new-video-reveals-theme-song/.244587",
-      "source": "Anime News Network",
-      "published": "2026-12-08T10:55:54+00:00",
-      "summary": "Title character Josemaru performs theme song \"Hatarakitakunai\""
-    },
-    {
-      "title": "Shangri-La Frontier Season 3's Main Promo Video Unveils Theme Songs",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-08/shangri-la-frontier-season-3-main-promo-video-unveils-theme-songs/.244588",
-      "source": "Anime News Network",
-      "published": "2026-12-08T10:41:02+00:00",
-      "summary": "Porno Graffitti performs opening song, HALVES perform ending song for January 10 anime"
-    },
-    {
-      "title": "Shangri-La Frontier Season 3 Anime Releases Main Trailer",
-      "url": "https://crunchyroll.com/news/latest/2026/12/8/shangri-la-frontier-season-3-anime-main-trailer-theme-songs",
-      "source": "Crunchyroll",
-      "published": "2026-12-08T10:40:00+00:00",
-      "summary": "Crunchyroll will stream the new series after it debuts on January 10, 2027"
-    },
-    {
-      "title": "Game Creator, Screenwriter, Music Composer Jun Maeda Passes Away at 51",
-      "url": "https://crunchyroll.com/news/latest/2026/12/8/game-creator-screenwriter-jun-maeda-passes-away-at-51",
-      "source": "Crunchyroll",
-      "published": "2026-12-08T10:26:00+00:00",
-      "summary": "Maeda worked on Key series Air and Clannad, as well as the Angel Beats! and Charlotte anime series"
-    },
-    {
-      "title": "Jun Maeda, Creator of 'Kanon' and 'Clannad', Dies at 51",
-      "url": "https://myanimelist.net/news/75033704?_location=rss",
-      "source": "MyAnimeList",
-      "published": "2026-12-08T10:10:19+00:00",
-      "summary": "Jun Maeda, the acclaimed writer, lyricist, and composer best known for his work on visual novels such as Kanon, Air, Clannad, and Little Busters!, died on November 28 due to pharyngeal cancer. He was 51. Visual Arts announced the news on Tuesday, stating that Maeda had been receiving treatment for a pharyngeal cancer. According to the announcement, his funeral was held privately with only close relatives in attendance, while a memorial service is planned for a later date. &quot;All of us at Visu"
-    },
-    {
-      "title": "Kanon, Air, Clannad, Heaven Burns Red's Jun Maeda Dies at 51",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-08/kanon-air-clannad-heaven-burns-red-jun-maeda-dies-at-51/.244586",
-      "source": "Anime News Network",
-      "published": "2026-12-08T09:55:54+00:00",
-      "summary": "Maeda diagnosed with pharyngeal cancer, went on palliative care in October"
-    },
-    {
-      "title": "'Spirit Circle' Reveals Additional Cast, Staff, Opening Theme, Second Promo",
-      "url": "https://myanimelist.net/news/75033653?_location=rss",
-      "source": "MyAnimeList",
-      "published": "2026-12-08T09:44:42+00:00",
-      "summary": "The official website for the television anime adaptation of Satoshi Mizukami&#039;s Spirit Circle manga revealed the additional cast, staff, main visual (pictured), opening theme, and second promotional video on Tuesday. The anime is scheduled to premiere on Tokyo MX on December 27 at 6 p.m., with a total of 18 episodes. The first seven episodes will air consecutively as a three-hour special, followed by broadcasts on BS12, Sun TV, and other stations. Episodes 8 onward will begin airing and stre"
-    },
-    {
-      "title": "Spirit Circle TV Anime's 2nd Trailer Reveals More Cast & Staff, December 27 Debut",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-08/spirit-circle-tv-anime-2nd-trailer-reveals-more-cast-and-staff-december-27-debut/.244585",
-      "source": "Anime News Network",
-      "published": "2026-12-08T09:09:49+00:00",
-      "summary": "Hiromu Mineta, Shōmaru Zōza, Kana Asumi, Rina Honnizumi join anime's cast"
-    },
-    {
-      "title": "Spirit Circle Anime Premieres on December 27, Will Stream on Crunchyroll",
-      "url": "https://crunchyroll.com/news/latest/2026/12/8/spirit-circle-anime-december-27-premiere-trailer-visual-stream-crunchyroll",
-      "source": "Crunchyroll",
-      "published": "2026-12-08T09:04:00+00:00",
-      "summary": "The first seven episodes will premiere on December 27, 2026"
-    },
-    {
-      "title": "Suzusuke's The One-Eyed, One-Armed, One-Legged Sorcerer Novels Has Anime in the Works",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-08/suzusuke-the-one-eyed-one-armed-one-legged-sorcerer-novels-has-anime-in-the-works/.244578",
-      "source": "Anime News Network",
-      "published": "2026-12-08T05:23:00+00:00",
-      "summary": "Novel about boy with missing limbs who turns to a powerful mage launched in 2021"
-    },
-    {
-      "title": "Free Fire: Daybreak Anime Announces 3 Main Cast Members",
-      "url": "https://crunchyroll.com/news/latest/2026/12/8/free-fire-daybreak-anime-main-cast-members",
-      "source": "Crunchyroll",
-      "published": "2026-12-08T04:22:00+00:00",
-      "summary": "The anime streams free on YouTube worldwide starting April 2027"
-    },
-    {
-      "title": "Light Novel 'Sekigan Sekiwan Sekkyaku no Majutsushi' Receives Anime Adaptation",
-      "url": "https://myanimelist.net/news/75032944?_location=rss",
-      "source": "MyAnimeList",
-      "published": "2026-12-08T03:59:29+00:00",
-      "summary": "Publishing company TO Books announced an anime adaptation of Suzusuke&#039;s Sekigan Sekiwan Sekkyaku no Majutsushi: Mori no Koya ni Komotteitara Haya 2000-nen. Kizukeba Majin to Yobareteita. Boku wa Tada Majutsu no Tankyuu wo Shitai dake nanoni (The One-Eyed, One-Armed, One-Legged Sorcerer) light novel on Tuesday, revealing an announcement visual (pictured above). Suzusuke originally began writing the fantasy novel on the Shousetsuka ni Narou website in October 2021, with the series also publi."
-    },
-    {
-      "title": "The One-Eyed, One-Armed, One-Legged Sorcerer Anime Adaptation Announced",
-      "url": "https://crunchyroll.com/news/latest/2026/12/8/the-one-eyed-one-armed-one-legged-sorcerer-anime-adaptation-announced",
-      "source": "Crunchyroll",
-      "published": "2026-12-08T03:42:00+00:00",
-      "summary": "The series follows a powerful magician named Ains"
-    },
-    {
-      "title": "Magical Buffs Anime's Video Unveils More Cast, Ending Song, Early Netflix Debut Details",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-07/magical-buffs-anime-video-unveils-more-cast-ending-song-early-netflix-debut-details/.244576",
-      "source": "Anime News Network",
-      "published": "2026-12-08T03:20:15+00:00",
-      "summary": "Iori Noguchi, Asuna Tomari, Aimi Ozawa join cast; Mori Calliope performs ending song \"revive\""
-    },
-    {
-      "title": "Magical Buffs: The Support Caster is Stronger Than He Realized! Anime Previews Mori Calliope Ending Theme Song in New Trailer",
-      "url": "https://crunchyroll.com/news/latest/2026/12/8/magical-buffs-the-support-caster-is-stronger-than-he-realized-anime-mori-calliope-ending-theme-song-trailer",
-      "source": "Crunchyroll",
-      "published": "2026-12-08T02:50:00+00:00",
-      "summary": "Crunchyroll will stream the fantasy series as it airs"
-    },
-    {
-      "title": "Gachiakuta Anime's New Season 2 Video Confirms 2027 Debut",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-07/gachiakuta-anime-new-season-2-video-confirms-2027-debut/.244574",
-      "source": "Anime News Network",
-      "published": "2026-12-08T02:42:40+00:00",
-      "summary": "Anime's 1st season debuted in July 2025"
-    },
-    {
-      "title": "Live-Action My Noisy Roommate Series Reveals Main Cast, January 24 Debut",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-07/live-action-my-noisy-roommate-series-reveals-main-cast-january-24-debut/.244572",
-      "source": "Anime News Network",
-      "published": "2026-12-08T02:39:09+00:00",
-      "summary": "Sōsuke Ogata, ICEx's Ryūto Yamamoto play Nijio Yūki, Osuke Kuroe"
-    },
-    {
-      "title": "'Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made' Reveals Additional Cast, Staff, Ending Theme, Third Promo",
-      "url": "https://myanimelist.net/news/75032712?_location=rss",
-      "source": "MyAnimeList",
-      "published": "2026-12-08T02:22:01+00:00",
-      "summary": "The official website of the Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) television anime revealed additional cast, staff, the ending theme, and a third promotional video on Tuesday. The anime series adapting Haka Tokura and Shin Arakawa&#039;s action fantasy manga is scheduled to premiere on January 4 at 10:00 p.m. on Tokyo MX, followed by BS11, Hokkaido Broadcasting, and other stations. Cast Laura: Iori Noguchi (=L."
-    },
-    {
-      "title": "A Tale of the Secret Saint Stage Play Trailer Unveils Cast Visuals in Costume",
-      "url": "https://crunchyroll.com/news/latest/2026/12/8/a-tale-of-the-secret-saint-stage-play-trailer-cast-visuals-in-costume",
-      "source": "Crunchyroll",
-      "published": "2026-12-08T02:17:00+00:00",
-      "summary": "The play is set to run in Tokyo from January 21 to 24, 2027"
-    },
-    {
-      "title": "Musicians Hiroyuki Sawano, Kohta Yamamoto to Play Greatest Hits from Attack on Titan Live on YouTube",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-07/musicians-hiroyuki-sawano-kohta-yamamoto-to-play-greatest-hits-from-attack-on-titan-live-on-youtube/.244554",
-      "source": "Anime News Network",
-      "published": "2026-12-08T02:00:00+00:00",
-      "summary": "1st of 6 live videos debuts on Tuesday"
-    },
-    {
-      "title": "Maya Miyazaki's Not a Serious Relationship Manga Gets Live-Action Series",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-07/maya-miyazaki-not-a-serious-relationship-manga-gets-live-action-series/.244571",
-      "source": "Anime News Network",
-      "published": "2026-12-08T01:19:42+00:00",
-      "summary": "Kanna Takeuchi, EXILE's Naoto star in January 6 show about woman dating man who is actually scum"
-    },
-    {
-      "title": "Gachiakuta Season 2 Anime Announces 2027 Premiere in New Trailer",
-      "url": "https://crunchyroll.com/news/latest/2026/12/8/gachiakuta-season-2-anime-2027-premiere-new-trailer",
-      "source": "Crunchyroll",
-      "published": "2026-12-08T01:00:00+00:00",
-      "summary": "Crunchyroll will stream the new season as it airs"
-    },
-    {
-      "title": "'Wanpaku! Touken Ranbu' Unveils Cast Members, First Promo",
-      "url": "https://myanimelist.net/news/75032533?_location=rss",
-      "source": "MyAnimeList",
-      "published": "2026-12-08T00:55:44+00:00",
-      "summary": "The official X account for the Wanpaku! Touken Ranbu television anime unveiled the cast members, a key visual (pictured), and the first promotional video on Monday. The anime series, based on the character project designed and produced by Sanrio for the Touken Ranbu Online game, will premiere on January 6 at 9:54 p.m. on Tokyo MX. Cast Munechika Mikazuki: Kousuke Toriumi (Yowamushi Pedal) Kogitsunemaru: Takashi Kondou (Katekyou Hitman Reborn!) Taikogane Sadamune: Kouji Takahashi (Seikoku no Drag"
-    },
-    {
-      "title": "BLESS Anime Previews tuki. Opening Theme Song in New Trailer",
-      "url": "https://crunchyroll.com/news/latest/2026/12/8/bless-anime-opening-theme-song-trailer",
-      "source": "Crunchyroll",
-      "published": "2026-12-08T00:55:00+00:00",
-      "summary": "Crunchyroll will stream the drama series as it airs"
     }
   ]
 }
