@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T06:33:00.488985+00:00",
+  "lastUpdated": "2026-12-30T19:34:16.490570+00:00",
   "sourcesUpdated": [
     "MyAnimeList",
     "Anime News Network",
@@ -7,6 +7,90 @@
   ],
   "sourcesUnavailable": [],
   "articles": [
+    {
+      "title": "OMORI Manga Switches to Bimonthly Serialization",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/omori-manga-switches-to-bimonthly-serialization/.245191",
+      "source": "Anime News Network",
+      "published": "2026-12-30T19:00:00+00:00",
+      "summary": "Manga launched in June 2024 with monthly serialization"
+    },
+    {
+      "title": "March on Earth's Mikase Hayashi Launches New Manga in January",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/march-on-earth-mikase-hayashi-launches-new-manga-in-january/.245199",
+      "source": "Anime News Network",
+      "published": "2026-12-30T18:00:00+00:00",
+      "summary": "Ao wa Megutte Haru ni Naru centers on amnesiac girl sent back in time to high school"
+    },
+    {
+      "title": "Rent-A-Girlfriend Season 5 Anime Series Review",
+      "url": "https://www.animenewsnetwork.com/review/rent-a-girlfriend-season-5/anime-series/.244306",
+      "source": "Anime News Network",
+      "published": "2026-12-30T17:00:00+00:00",
+      "summary": "This is probably the second most interesting season of Rent-A-Girlfriend that has come out thus far. Does that mean that the season was good? Absolutely not."
+    },
+    {
+      "title": "Duel Masters GT Manga Launches 4th Part 'Girls of Traversal'",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349",
+      "source": "Anime News Network",
+      "published": "2026-12-30T17:00:00+00:00",
+      "summary": "Duel Masters GT4 -Girls of Traversal- features Techno Samurai"
+    },
+    {
+      "title": "Mobile Suit Gundam Battle Operation 2 Game Ends Service, Gets Offline Version",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/mobile-suit-gundam-battle-operation-2-game-ends-service-gets-offline-version/.245348",
+      "source": "Anime News Network",
+      "published": "2026-12-30T16:00:00+00:00",
+      "summary": "Game ends service in spring 2027"
+    },
+    {
+      "title": "Year in Review: Our Favorite Video Games, Moments & More From 2026",
+      "url": "https://crunchyroll.com/news/features/2026/12/30/favorite-video-games-2026-crunchyroll-news",
+      "source": "Crunchyroll",
+      "published": "2026-12-30T16:00:00+00:00",
+      "summary": "We are so back (in Hyrule) baby!"
+    },
+    {
+      "title": "K MANGA Reports Data Breach for 3rd-Party Service KARTE",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/k-manga-reports-data-breach-for-3rd-party-service-karte/.245339",
+      "source": "Anime News Network",
+      "published": "2026-12-30T15:00:42+00:00",
+      "summary": "Some users' reference ID numbers, birth year/month exposed, but no other data or login credentials accessed"
+    },
+    {
+      "title": "Interview: Director Atsushi Nishigori on Making Something Truly \"GROTESQQQUE\"",
+      "url": "https://www.animenewsnetwork.com/interview/2026-12-30/director-atsushi-nishigori-on-making-something-truly-grotesqqque/.245286",
+      "source": "Anime News Network",
+      "published": "2026-12-30T14:00:00+00:00",
+      "summary": "\"Structure-wise and style-wise, I think that the word 'grotesque' really expresses the whole film. And as for adding the Qs, I like the shape of the letter Q and think it's really cute.\""
+    },
+    {
+      "title": "Shunji Etō's New Manga Launches on WEBTOON in 9 Languages",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280",
+      "source": "Anime News Network",
+      "published": "2026-12-30T09:38:22+00:00",
+      "summary": "The Assassin Hero's Astra Path manga launched on December 21"
+    },
+    {
+      "title": "Akira Akatsuki to End Glico With Landmines Manga on January 8",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/akira-akatsuki-to-end-glico-with-landmines-manga-on-january-8/.245292",
+      "source": "Anime News Network",
+      "published": "2026-12-30T09:32:38+00:00",
+      "summary": "Manga adaptation of Yugo Aosaki novel launched in October 2024"
+    },
+    {
+      "title": "'Dōshi Shōjo yo, Teki o Ute' Manga About Female WW2 Soviet Sniper Enters Last Arc",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/doshi-shojo-yo-teki-o-ute-manga-about-female-ww2-soviet-sniper-enters-last-arc/.245341",
+      "source": "Anime News Network",
+      "published": "2026-12-30T09:26:25+00:00",
+      "summary": "Manga launched in July 2023"
+    },
+    {
+      "title": "The Fed-Up Office Lady Wants to Serve the Villainess Manga to End in Volume 8",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/the-fed-up-office-lady-wants-to-serve-the-villainess-manga-to-end-in-volume-8/.245340",
+      "source": "Anime News Network",
+      "published": "2026-12-30T09:19:41+00:00",
+      "summary": "Manga launched in August 2022; volume 7 shipped on December 24"
+    },
     {
       "title": "Kou Fumimura's Manga Lover Manga Ends",
       "url": "https://www.animenewsnetwork.com/news/2026-12-30/kou-fumimura-manga-lover-manga-ends/.245232",
@@ -330,18 +414,18 @@
       "summary": "Series originally aired in Japan in 2016"
     },
     {
-      "title": "A Certain Dark Item ‒ Episode 11",
-      "url": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-11/.245285",
-      "source": "Anime News Network",
-      "published": "2026-12-28T18:30:00+00:00",
-      "summary": "Neither superpowers nor intelligence are what make Mugino truly dangerous. Rather, it's simply not caring about the consequences of her actions."
-    },
-    {
       "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
       "url": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
       "source": "Anime News Network",
       "published": "2026-12-28T18:30:00+00:00",
       "summary": "Crunchyroll streams in Latin America, Oceania; Neflix streams in Latin America, ANZ"
+    },
+    {
+      "title": "A Certain Dark Item ‒ Episode 11",
+      "url": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-11/.245285",
+      "source": "Anime News Network",
+      "published": "2026-12-28T18:30:00+00:00",
+      "summary": "Neither superpowers nor intelligence are what make Mugino truly dangerous. Rather, it's simply not caring about the consequences of her actions."
     },
     {
       "title": "Oceanveil Streams 'In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked' Anime",
@@ -622,90 +706,6 @@
       "source": "Crunchyroll",
       "published": "2026-12-27T14:16:00+00:00",
       "summary": "The media mix adaptation premieres on January 7"
-    },
-    {
-      "title": "'Hataraku Maou-sama!' Author Begins New Light Novel",
-      "url": "https://myanimelist.net/news/75101568?_location=rss",
-      "source": "MyAnimeList",
-      "published": "2026-12-27T13:56:29+00:00",
-      "summary": "Publishing company Kadokawa announced on November 5 that Satoshi Wagahara, author of the Hataraku Maou-sama! (The Devil Is a Part-Timer!) light novel, will launch a new light novel titled Maigo-senpai to Isekai de Shitai Koto: Isekai Tansaku-bu Katsudou Kiroku, with illustration by Mashiro Kta. The first volume will publish under the Dengeki Bunko imprint on January 8, 2027. Wagahara originally began penning the Hataraku Maou-sama! (The Devil Is a Part-Timer!) light novel as a novel submission u"
-    },
-    {
-      "title": "Additional Cast for 'Spirit Circle' Announced",
-      "url": "https://myanimelist.net/news/75101386?_location=rss",
-      "source": "MyAnimeList",
-      "published": "2026-12-27T12:21:31+00:00",
-      "summary": "The official website for the television anime adaptation of Satoshi Mizukami&#039;s Spirit Circle manga announced additional cast on Sunday. The anime premiered with its first seven episodes airing consecutively as a three-hour special on Tokyo MX on Sunday at 6 p.m., followed by broadcasts on BS12, Sun TV, and other stations. The 18-episode series will continue airing and streaming weekly from episode 8 onward, beginning January 8 at 11.30 p.m. Cast Azuma-sensei: Susumu Chiba (Chiyu Mahou no Ma"
-    },
-    {
-      "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
-      "url": "https://myanimelist.net/news/75101074?_location=rss",
-      "source": "MyAnimeList",
-      "published": "2026-12-27T09:27:32+00:00",
-      "summary": "The official website for the television anime adaptation of Akira Kazugai&#039;s Odoru Sennen Kazoku (Millennium Family) manga revealed additional staff and first promotional video on Sunday. The anime will premiere on 28 TBS-affiliated stations and BS11 in April 2027. Staff Color Design: Akiko Shibata (Choujun! Choujou-senpai) Art Director: Norifumi Nakamura (Ame to Kimi to) Director of Photography: Shinya Kanetake (Mizu Zokusei no Mahoutsukai) Editing: Mutsumi Takemiya (Witch Watch) Sound Dire"
-    },
-    {
-      "title": "Millennium Family Anime Reveals April 2027 Broadcast in New Trailer",
-      "url": "https://crunchyroll.com/news/latest/2026/12/27/millennium-family-anime-april-2027-broadcast-trailer",
-      "source": "Crunchyroll",
-      "published": "2026-12-27T09:23:00+00:00",
-      "summary": "Studio PartsCraft is producing the series' animation"
-    },
-    {
-      "title": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
-      "source": "Anime News Network",
-      "published": "2026-12-27T09:01:37+00:00",
-      "summary": "Rikuya Yasuda, Katsuyuki Konishi, Lynn, more star in anime"
-    },
-    {
-      "title": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260",
-      "source": "Anime News Network",
-      "published": "2026-12-27T08:50:02+00:00",
-      "summary": "Yūsuke Kobayashi, Konomi Kohara performed in season 2 finale on Sunday"
-    },
-    {
-      "title": "'Ao no Hako' Season 3 Announced",
-      "url": "https://myanimelist.net/news/75100974?_location=rss",
-      "source": "MyAnimeList",
-      "published": "2026-12-27T08:36:22+00:00",
-      "summary": "The 12th and final episode of Ao no Hako Season 2 (Blue Box Season 2) ended with an announcement of a third season on Sunday. The website also revealed additional cast pair and announcement visual (pictured), and promotional video. Voice actors Yuusuke Kobayashi (Tetsunabe no Jan!) and Konomi Kohara (Awajima Hyakkei) are joining the cast as Haruto Yusa and Akari Hyodo, respectively. Produced by Telecom Animation Film, the first season aired in 25 episodes in Fall 2024. The second season produced"
-    },
-    {
-      "title": "Blue Box Season 3 Anime Announced",
-      "url": "https://crunchyroll.com/news/latest/2026/12/27/blue-box-season-3-anime-announced",
-      "source": "Crunchyroll",
-      "published": "2026-12-27T08:20:00+00:00",
-      "summary": "The sports romance series' second season concluded today"
-    },
-    {
-      "title": "Merry Christmas 2026 From Around the Anime World, Part X",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-x/.245245",
-      "source": "Anime News Network",
-      "published": "2026-12-26T20:30:00+00:00",
-      "summary": "Featuring Witch Hat Atelier, DAN DA DAN, Pragmata, Kingdom, Dragon Quest , Tadatoshi Fujimaki, Jōji Nakata, The Beloved Incompetent Stepmom, Happy Kanako's Killer Life, Tama & Friends: Uchi no Tama Shirimasen ka?, & more!"
-    },
-    {
-      "title": "Merry Christmas 2026 From Around the Anime World, Part IX",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-ix/.245242",
-      "source": "Anime News Network",
-      "published": "2026-12-26T19:30:00+00:00",
-      "summary": "Featuring Dragon Ball, Naruto, Digimon, Danmachi, Mega Man , Yui Ogura, MARRIAGETOXIN, Where is the Elf Teacher's Toilet?, Fatal Fury: City of the Wolves, Hikaru Iida, & more!"
-    },
-    {
-      "title": "Horror Manga Creator Hideshi Hino Dies at 80",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-26/horror-manga-creator-hideshi-hino-dies-at-80/.245246",
-      "source": "Anime News Network",
-      "published": "2026-12-26T18:47:33+00:00",
-      "summary": "Creator of Panorama of Hell, Red Snake, The Town of Pigs manga was diagnosed with pancreatic cancer"
-    },
-    {
-      "title": "Nia Liston: The Merciless Maiden Volumes 9-11 Light Novel Review",
-      "url": "https://www.animenewsnetwork.com/review/nia-liston/the-merciless-maiden/volumes-9-11/.244799",
-      "source": "Anime News Network",
-      "published": "2026-12-26T17:00:00+00:00",
-      "summary": "Nia Liston has achieved everything she can in the country of Altoire. She must leave her home to find greater challenges, so she decides to take on an entire country."
     }
   ]
 }
