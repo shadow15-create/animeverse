@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T19:34:16.490570+00:00",
+  "lastUpdated": "2026-12-31T06:25:09.419620+00:00",
   "sourcesUpdated": [
     "MyAnimeList",
     "Anime News Network",
@@ -7,6 +7,27 @@
   ],
   "sourcesUnavailable": [],
   "articles": [
+    {
+      "title": "Yaiba: Samurai Legend Makes International Space Station Debut",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-30/yaiba-samurai-legend-makes-international-space-station-debut/.245350",
+      "source": "Anime News Network",
+      "published": "2026-12-31T02:00:00+00:00",
+      "summary": "Series creator Gosho Aoyama sends congratulatory message… from space"
+    },
+    {
+      "title": "North American Anime, Manga Releases, December 27-January 2",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
+      "source": "Anime News Network",
+      "published": "2026-12-30T22:00:00+00:00",
+      "summary": "A Couple Drifting in the Wind, Ichi the Killer manga ship"
+    },
+    {
+      "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
+      "source": "Anime News Network",
+      "published": "2026-12-30T21:30:00+00:00",
+      "summary": "Gomachi Yamada's manga adaptation debuts on January 19"
+    },
     {
       "title": "OMORI Manga Switches to Bimonthly Serialization",
       "url": "https://www.animenewsnetwork.com/news/2026-12-30/omori-manga-switches-to-bimonthly-serialization/.245191",
@@ -414,18 +435,18 @@
       "summary": "Series originally aired in Japan in 2016"
     },
     {
-      "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
-      "source": "Anime News Network",
-      "published": "2026-12-28T18:30:00+00:00",
-      "summary": "Crunchyroll streams in Latin America, Oceania; Neflix streams in Latin America, ANZ"
-    },
-    {
       "title": "A Certain Dark Item ‒ Episode 11",
       "url": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-11/.245285",
       "source": "Anime News Network",
       "published": "2026-12-28T18:30:00+00:00",
       "summary": "Neither superpowers nor intelligence are what make Mugino truly dangerous. Rather, it's simply not caring about the consequences of her actions."
+    },
+    {
+      "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
+      "source": "Anime News Network",
+      "published": "2026-12-28T18:30:00+00:00",
+      "summary": "Crunchyroll streams in Latin America, Oceania; Neflix streams in Latin America, ANZ"
     },
     {
       "title": "Oceanveil Streams 'In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked' Anime",
@@ -685,27 +706,6 @@
       "source": "Anime News Network",
       "published": "2026-12-27T16:53:59+00:00",
       "summary": "Series debuts on January 7"
-    },
-    {
-      "title": "Light Novel 'Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken' Concludes with 8th Volume",
-      "url": "https://myanimelist.net/news/75102017?_location=rss",
-      "source": "MyAnimeList",
-      "published": "2026-12-27T16:20:35+00:00",
-      "summary": "The official X account for author Mayo Momoyo announced on Thursday that the Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken (Always a Catch!) light novel series will end with its eighth volume, scheduled to be released on January 7. Momoyo originally penned the fantasy romance series as a short story on the Shousetsuka ni Narou website in October 2020, before launching a sequel series in December 2020. Square Enix began publishing the light novel under their SQEX Novel impr"
-    },
-    {
-      "title": "Spirit Circle Anime Shares New Cast Additions, Creditless Ending Video",
-      "url": "https://crunchyroll.com/news/latest/2026/12/27/spirit-circle-anime-new-cast-additions-creditless-ending-video",
-      "source": "Crunchyroll",
-      "published": "2026-12-27T14:47:00+00:00",
-      "summary": "The first seven episodes are now streaming on Crunchyroll"
-    },
-    {
-      "title": "Charisma Anime Shares Main Trailer",
-      "url": "https://crunchyroll.com/news/latest/2026/12/27/charisma-anime-main-trailer",
-      "source": "Crunchyroll",
-      "published": "2026-12-27T14:16:00+00:00",
-      "summary": "The media mix adaptation premieres on January 7"
     }
   ]
 }
