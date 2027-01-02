@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T19:53:27.550168+00:00",
+  "lastUpdated": "2027-01-02T06:21:33.919410+00:00",
   "sourcesUpdated": [
     "MyAnimeList",
     "Anime News Network",
@@ -7,6 +7,27 @@
   ],
   "sourcesUnavailable": [],
   "articles": [
+    {
+      "title": "The Fledgling Demon Lord's Starter Shop English Dub Now Streaming on Crunchyroll",
+      "url": "https://crunchyroll.com/news/announcements/2027/1/2/the-fledgling-demon-lords-starter-shop-anime-english-dub-now-streaming-on-crunchyroll",
+      "source": "Crunchyroll",
+      "published": "2027-01-02T04:00:00+00:00",
+      "summary": "Brandon Allan Majella leads the cast as Villager"
+    },
+    {
+      "title": "Winter 2027 Simulcast List",
+      "url": "https://myanimelist.net/news/75123022?_location=rss",
+      "source": "MyAnimeList",
+      "published": "2027-01-02T00:11:05+00:00",
+      "summary": "In this thread, you&#039;ll find a comprehensive list of television anime acquired for simulcast release during the Winter 2027 season. Anime series licensed for home video release can be found here. This post will be continuously updated as more simulcasts are announced. Feel free to post in this thread if you find a series that we are missing. Akiba Pass TV (German-speaking Europe) Shin Samurai-den Yaiba: Kaguya-hen (Yaiba: Samurai Legend Season 2) Toratsugumi: Tsugumi Project (Tsugumi Project"
+    },
+    {
+      "title": "Q1 2027 Anime & Manga Licenses",
+      "url": "https://myanimelist.net/news/75123018?_location=rss",
+      "source": "MyAnimeList",
+      "published": "2027-01-02T00:09:19+00:00",
+      "summary": "In this thread, you&#039;ll find a comprehensive list of anime and manga licensed in the fourth quarter (Jan-Mar) of 2027. Winter 2027 anime which were licensed before the quarter began will also be carried over for convenience. Please note that the anime licenses are for home video release; simulcast acquisitions for Winter 2027 can be found here. Digital releases are noted with an asterisk (*). This post will be continuously updated as more licenses are announced. If you have a license that we"
+    },
     {
       "title": "North American Anime & Manga Releases for January",
       "url": "https://myanimelist.net/news/75122095?_location=rss",
@@ -685,27 +706,6 @@
       "source": "Anime News Network",
       "published": "2026-12-29T00:00:00+00:00",
       "summary": "Aliens , The Terminator films actor, Immortal Grand Prix voice actor died on December 17"
-    },
-    {
-      "title": "Nintendo Files Patent Application for AI-powered Game Data Compression Technology",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-28/nintendo-files-patent-application-for-ai-powered-game-data-compression-technology/.245198",
-      "source": "Anime News Network",
-      "published": "2026-12-28T23:00:00+00:00",
-      "summary": "Patent uses bespoke neural networks to efficiently compress groups of files"
-    },
-    {
-      "title": "Tokyopop Licenses 3 BL Manga, 4 Tokyopop Kids Titles, Kilala Princess Deluxe Omnibus",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-28/tokyopop-licenses-3-bl-manga-4-tokyopop-kids-titles-kilala-princess-deluxe-omnibus/.245223",
-      "source": "Anime News Network",
-      "published": "2026-12-28T22:30:00+00:00",
-      "summary": "Strobe in the Dark: Spotlight , Set My Heart on Fire , Let's Fall in Love in Every Lifetime"
-    },
-    {
-      "title": "The Apothecary Diaries Anime Film Drops to #3, Chiikawa Anime Film Stays at #4",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-28/the-apothecary-diaries-anime-film-drops-to-no.3-chiikawa-anime-film-stays-at-no.4/.245129",
-      "source": "Anime News Network",
-      "published": "2026-12-28T22:00:00+00:00",
-      "summary": "Godzilla Minus Zero drops to #6, The Witch on the Holy Night anime film to #9"
     }
   ]
 }
